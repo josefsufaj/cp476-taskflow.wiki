@@ -1,0 +1,3 @@
+Date: Wednesday, April 4, 2026, 5:00 PM - 7:30 PM Location: Discord Voice Channel Attendees: Allen Dolgonos, Chris Ooi En Shen, Joey Sufaj Meeting Type: Milestone 3 Planning, Team Catchup
+# Agenda Items Discussed
+1. Planning final steps: The team finalized what was needed to be completed for Project Milestone 3 especially in regards to the demo video and documents/items required for the final project milestone 3 submission
